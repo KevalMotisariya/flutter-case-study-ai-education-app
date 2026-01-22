@@ -146,3 +146,19 @@ This case study reflects **real production engineering under real constraints**:
 - Real leadership responsibility  
 
 The focus here is not source code — it is **ownership, decision-making, and execution at scale**.
+
+---
+
+## 🧑‍💻 Author
+
+**Keval Motisariya**  
+Aspiring Full Stack Developer
+- GitHub: https://github.com/KevalMotisariya
+- Portfolio: https://kevalmotisariyadev.lovable.app/
+- LinkedIn: https://www.linkedin.com/in/keval-motisariya/
+- Email: kevalmotisariya225@gmail.com
+- Contact: +91 9023966995
+
+---
+
+⭐ If you like this case-study, consider giving it a star!
